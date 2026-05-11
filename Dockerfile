@@ -1,8 +1,8 @@
-FROM golang:1.18
+FROM golang:1.25
 
 WORKDIR /app
 COPY . .
 
 RUN go mod tidy
 
-CMD ["go", "run", "cmd/api/main.go"]
+CMD ["go", "run", "./cmd/api"]
